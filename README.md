@@ -2,6 +2,6 @@
 
 Disciplina: Programação Backend
 
-Docente: Aline
+Docente: Aline Lopes
 
 Discentes: Igor Gabriel, Iago Lopes, Arthur Barboza
